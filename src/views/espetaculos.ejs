@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Espetáculos</title>
+</head>
+<body>
+    <h1>Espetáculos</h1>
+
+    <table border="1">
+        <tr>
+            <th>Título</th>
+            <th>Data</th>
+            <th>Lotação</th>
+            <th>Teatro</th>
+        </tr>
+
+        <% espetaculos.forEach(e => { %>
+            <tr>
+                <td><%= e.titulo %></td>
+                <td><%= e.data %></td>
+                <td><%= e.lotacao %></td>
+                <td><%= e.teatro.nome %></td>
+            </tr>
+        <% }); %>
+    </table>
+</body>
+</html>
