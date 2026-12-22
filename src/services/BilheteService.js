@@ -41,7 +41,7 @@ export class BilheteService {
         return this.repository.criar(data);
     }
 
-    buscarEspectadores(id) {
+    listarEspectadores(id) {
         return this.repository.listaEspectadores(id);
     }
 }
